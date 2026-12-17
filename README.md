@@ -239,6 +239,7 @@ Suggested row format:
 | Agent Skill Framework: Perspectives on the Potential of Small Language Models in Industrial Environments | [https://arxiv.org/abs/2602.16653](https://arxiv.org/abs/2602.16653) | Yangjie Xu, Lujun Li, Lama Sleem, Niccolo Gentile, Yewei Song, Yiqun Wang, Siming Ji, Wenbo Wu, Radu State | 2026 |
 | Procedural Knowledge Improves Agentic LLM Workflows | [https://arxiv.org/abs/2511.07568](https://arxiv.org/abs/2511.07568) | Vincent Hsiao, Mark Roberts, Leslie Smith | 2025 |
 | SkillCraft: Can LLM Agents Learn to Use Tools Skillfully? | [https://arxiv.org/abs/2603.00718](https://arxiv.org/abs/2603.00718) | Shiqi Chen, Jingze Gai, Ruochen Zhou, Jinghan Zhang, Tongyao Zhu, Junlong Li, Kangrui Wang, Zihan Wang, Zhengyu Chen, Klara Kaleb, Ning Miao, Siyang Gao, Cong Lu, Manling Li, Junxian He, Yee Whye Teh | 2026 |
+| Tool Differentia: Relational Static Analysis for AI Agent Tool Descriptions | [https://doi.org/10.5281/zenodo.21820025](https://doi.org/10.5281/zenodo.21820025) | Rolando Bosch | 2026 |
 
 ### Multi-Agent System Integration
 
